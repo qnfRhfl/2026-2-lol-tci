@@ -1,0 +1,36 @@
+[TOP] 1,706,014행, 피처 ['f_cs', 'f_soloKill', 'f_deaths', 'f_dmgTaken', 'f_dmgToChamp', 'f_plates', 'f_cc', 'f_eliteKA']
+[TOP] 탐색 완료 Ridge {'alpha': 100}, GBDT {'learning_rate': 0.05, 'max_iter': 600, 'max_leaf_nodes': 15, 'min_samples_leaf': 100}, {'ridge_cv_rmse': 0.7765702661388685, 'gbdt_cv_rmse': 0.7592082795880284} (281s)
+[TOP] Ridge 테스트 {'RMSE': 0.7675354985726217, 'MAE': 0.6017283489929383, 'R2': 0.8373352212535636, 'signAcc_gold': 0.8946853395689305, 'n_rows': 340498}
+[TOP] GBDT 테스트 {'RMSE': 0.7471553453258587, 'MAE': 0.5858138852566759, 'R2': 0.845858918797814, 'signAcc_gold': 0.8952318015453437, 'n_rows': 340498}
+[TOP] Ridge t+5 {'RMSE': 1.244402866468876, 'MAE': 0.9872219356125419, 'R2': 0.5740021640225388, 'signAcc_gold': 0.8103498507838768, 'n_rows': 267158, 'same_time_RMSE_on_rows': 0.7244944774925945}
+[TOP] GBDT t+5 {'RMSE': 1.2383680217630364, 'MAE': 0.9827770406943533, 'R2': 0.5781239755605492, 'signAcc_gold': 0.8115231068450436, 'n_rows': 267158, 'same_time_RMSE_on_rows': 0.7070548197846991}
+[TOP] OOF fold 1/5
+[TOP] OOF fold 2/5
+[TOP] OOF fold 3/5
+[TOP] OOF fold 4/5
+[TOP] OOF fold 5/5
+[TOP] 완료 (437s)
+[JUNGLE] 1,706,014행, 피처 ['f_cs', 'f_ka', 'f_deaths', 'f_dmgToChamp', 'f_eliteKA', 'f_wardPlaced', 'f_wardKill']
+[JUNGLE] 탐색 완료 Ridge {'alpha': 10}, GBDT {'learning_rate': 0.05, 'max_iter': 300, 'max_leaf_nodes': 15, 'min_samples_leaf': 100}, {'ridge_cv_rmse': 0.6996849796703748, 'gbdt_cv_rmse': 0.6995338192567928} (257s)
+[JUNGLE] Ridge 테스트 {'RMSE': 0.7094544394900001, 'MAE': 0.5594566953633445, 'R2': 0.8547187763576719, 'signAcc_gold': 0.8458902798514605, 'n_rows': 340498}
+[JUNGLE] GBDT 테스트 {'RMSE': 0.7056040027821975, 'MAE': 0.5558522224817225, 'R2': 0.8562914725429852, 'signAcc_gold': 0.8444163699705218, 'n_rows': 340498}
+[JUNGLE] Ridge t+5 {'RMSE': 1.2997463792176853, 'MAE': 1.0344355951855733, 'R2': 0.5238205787596784, 'signAcc_gold': 0.7613098828534239, 'n_rows': 267158, 'same_time_RMSE_on_rows': 0.7017297017083182}
+[JUNGLE] GBDT t+5 {'RMSE': 1.2942159981034158, 'MAE': 1.0297144972595222, 'R2': 0.5278642154072541, 'signAcc_gold': 0.761651163529001, 'n_rows': 267158, 'same_time_RMSE_on_rows': 0.6988513116455985}
+[JUNGLE] OOF fold 1/5
+[JUNGLE] OOF fold 2/5
+[JUNGLE] OOF fold 3/5
+[JUNGLE] OOF fold 4/5
+[JUNGLE] OOF fold 5/5
+[JUNGLE] 완료 (340s)
+[MIDDLE] 1,706,014행, 피처 ['f_cs', 'f_soloKill', 'f_deaths', 'f_dmgTaken', 'f_ka', 'f_dmgToChamp', 'f_plates']
+[MIDDLE] 탐색 완료 Ridge {'alpha': 0.1}, GBDT {'learning_rate': 0.05, 'max_iter': 600, 'max_leaf_nodes': 15, 'min_samples_leaf': 100}, {'ridge_cv_rmse': 0.7943701580778731, 'gbdt_cv_rmse': 0.7912818388065264} (265s)
+[MIDDLE] Ridge 테스트 {'RMSE': 0.7882236374510174, 'MAE': 0.620308380819034, 'R2': 0.8178900034399261, 'signAcc_gold': 0.8715109291549106, 'n_rows': 340498}
+[MIDDLE] GBDT 테스트 {'RMSE': 0.7811558414752817, 'MAE': 0.61438830338506, 'R2': 0.821141227132543, 'signAcc_gold': 0.8697434974581119, 'n_rows': 340498}
+[MIDDLE] Ridge t+5 {'RMSE': 1.3079018714527735, 'MAE': 1.0385611068017186, 'R2': 0.5049514666019216, 'signAcc_gold': 0.7776834387373733, 'n_rows': 267158, 'same_time_RMSE_on_rows': 0.7601037656567233}
+[MIDDLE] GBDT t+5 {'RMSE': 1.3020202511666672, 'MAE': 1.0337206229343174, 'R2': 0.50939391086594, 'signAcc_gold': 0.7775564777858011, 'n_rows': 267158, 'same_time_RMSE_on_rows': 0.7557295887078583}
+[MIDDLE] OOF fold 1/5
+[MIDDLE] OOF fold 2/5
+[MIDDLE] OOF fold 3/5
+[MIDDLE] OOF fold 4/5
+[MIDDLE] OOF fold 5/5
+[MIDDLE] 완료 (409s)

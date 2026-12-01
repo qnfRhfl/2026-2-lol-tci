@@ -1,0 +1,21 @@
+# 원본 데이터와 추출 피처 (용량이 커서 저장소에 올리지 않음)
+match_data/
+features/
+features_test/
+match_0.json
+timeline_0.json
+results/*.pkl
+
+# 제출용 파일과 작업 중 사본
+submission/
+Readme_report.md
+Readme (1).md
+
+# 개발 환경
+__pycache__/
+.idea/
+*.pyc
+
+# 계정 식별자(PUUID)가 들어 있는 파일은 공개하지 않음
+puuid_challengers.txt
+results/*_summoners.csv

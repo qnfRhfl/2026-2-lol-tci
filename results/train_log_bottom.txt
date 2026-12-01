@@ -1,0 +1,12 @@
+[BOTTOM] 1,706,014행, 피처 ['f_cs', 'f_botKill', 'f_deaths', 'f_dmgTaken', 'f_dmgToChamp', 'f_wardPlaced', 'f_wardKill', 'f_cc', 'f_eliteKA']
+[BOTTOM] 탐색 완료 Ridge {'alpha': 100}, GBDT {'learning_rate': 0.05, 'max_iter': 600, 'max_leaf_nodes': 15, 'min_samples_leaf': 100}, {'ridge_cv_rmse': 0.9973854889003686, 'gbdt_cv_rmse': 0.9766504975188128} (273s)
+[BOTTOM] Ridge 테스트 {'RMSE': 0.9893959794238237, 'MAE': 0.781700952222074, 'R2': 0.7114453051988916, 'signAcc_gold': 0.8438330972439673, 'n_rows': 340498}
+[BOTTOM] GBDT 테스트 {'RMSE': 0.9639097756802804, 'MAE': 0.7607072756513318, 'R2': 0.7261198028339362, 'signAcc_gold': 0.8439200775367182, 'n_rows': 340498}
+[BOTTOM] Ridge t+5 {'RMSE': 1.4117078259314604, 'MAE': 1.1310962681037833, 'R2': 0.41799220752862853, 'signAcc_gold': 0.765360606485157, 'n_rows': 267158, 'same_time_RMSE_on_rows': 0.9433523998981223}
+[BOTTOM] GBDT t+5 {'RMSE': 1.4086968111193297, 'MAE': 1.1280877725853395, 'R2': 0.4204722748327203, 'signAcc_gold': 0.7649792182319152, 'n_rows': 267158, 'same_time_RMSE_on_rows': 0.9260087646632889}
+[BOTTOM] OOF fold 1/5
+[BOTTOM] OOF fold 2/5
+[BOTTOM] OOF fold 3/5
+[BOTTOM] OOF fold 4/5
+[BOTTOM] OOF fold 5/5
+[BOTTOM] 완료 (425s)
