@@ -10,7 +10,10 @@ import sys
 import numpy as np
 import pandas as pd
 
-OUT_DIR = os.environ.get("OUT_DIR", "results")
+# 이 파일이 있는 analysis 폴더의 상위 폴더(프로젝트 최상위)를 기준으로 경로를 잡는다.
+# 그래서 PyCharm에서 이 파일을 바로 실행해도(작업 폴더가 analysis여도) 같은 폴더를 쓴다.
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT_DIR = os.environ.get("OUT_DIR", os.path.join(ROOT, "results"))
 SEED = 42
 MIN_GAMES_PROFILE = 30     # 산점도·구간 프로필에 쓰는 최소 경기 수
 MIN_GAMES_RELIAB = 20      # 분할 신뢰도 계산 최소 경기 수

@@ -354,9 +354,11 @@ def open_writers(out_dir):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data-dir", default="match_data")
-    ap.add_argument("--out-dir", default="features")
-    ap.add_argument("--challengers", default="puuid_challengers.txt")
+    # 이 파일이 있는 폴더(프로젝트 최상위)를 기준으로 경로를 잡아, 어디서 실행해도 같은 폴더를 쓴다
+    root = os.path.dirname(os.path.abspath(__file__))
+    ap.add_argument("--data-dir", default=os.path.join(root, "match_data"))
+    ap.add_argument("--out-dir", default=os.path.join(root, "features"))
+    ap.add_argument("--challengers", default=os.path.join(root, "puuid_challengers.txt"))
     ap.add_argument("--workers", type=int, default=2,
                     help="동시에 처리할 파일 수. 파일 하나에 메모리 1~2GB 정도 쓴다")
     ap.add_argument("--test", action="store_true", help="match_0.json/timeline_0.json 만 처리")
@@ -367,7 +369,7 @@ def main():
         challengers = set(line.strip() for line in f if line.strip())
 
     if args.test:
-        pairs = [(0, "match_0.json", "timeline_0.json")]
+        pairs = [(0, os.path.join(root, "match_0.json"), os.path.join(root, "timeline_0.json"))]
         args.out_dir = args.out_dir + "_test"
     else:
         pairs = find_pairs(args.data_dir)

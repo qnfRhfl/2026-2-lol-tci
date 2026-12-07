@@ -4,7 +4,10 @@ results/ 의 JSON에서 보고서용 마크다운 표를 만든다 → results/r
 import json
 import os
 
-OUT_DIR = os.environ.get("OUT_DIR", "results")
+# 이 파일이 있는 analysis 폴더의 상위 폴더(프로젝트 최상위)를 기준으로 경로를 잡는다.
+# 그래서 PyCharm에서 이 파일을 바로 실행해도(작업 폴더가 analysis여도) 같은 폴더를 쓴다.
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT_DIR = os.environ.get("OUT_DIR", os.path.join(ROOT, "results"))
 LANES = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM"]
 
 

@@ -22,8 +22,11 @@ from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.model_selection import GridSearchCV, GroupKFold, GroupShuffleSplit
 
-FEAT_DIR = os.environ.get("FEAT_DIR", "features")
-OUT_DIR = os.environ.get("OUT_DIR", "results")
+# 이 파일이 있는 analysis 폴더의 상위 폴더(프로젝트 최상위)를 기준으로 경로를 잡는다.
+# 그래서 PyCharm에서 이 파일을 바로 실행해도(작업 폴더가 analysis여도) 같은 폴더를 쓴다.
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FEAT_DIR = os.environ.get("FEAT_DIR", os.path.join(ROOT, "features"))
+OUT_DIR = os.environ.get("OUT_DIR", os.path.join(ROOT, "results"))
 SEED = 42
 CLIP = 5.0            # 분 단위 z-score 이후 ±5로 자름(극단값 완화)
 EPS_GOLD = 100        # 부호 일치 정확도에서 제외할 골드 격차 크기(선행연구와 동일)

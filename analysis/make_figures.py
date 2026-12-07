@@ -13,8 +13,11 @@ import pandas as pd
 from matplotlib import font_manager
 
 matplotlib.use("Agg")
-OUT_DIR = os.environ.get("OUT_DIR", "results")
-FIG_DIR = os.environ.get("FIG_DIR", "figures")
+# 이 파일이 있는 analysis 폴더의 상위 폴더(프로젝트 최상위)를 기준으로 경로를 잡는다.
+# 그래서 PyCharm에서 이 파일을 바로 실행해도(작업 폴더가 analysis여도) 같은 폴더를 쓴다.
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT_DIR = os.environ.get("OUT_DIR", os.path.join(ROOT, "results"))
+FIG_DIR = os.environ.get("FIG_DIR", os.path.join(ROOT, "figures"))
 LANES = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM"]
 
 # 한글 글꼴: 시스템에 있는 것 중 첫 번째
